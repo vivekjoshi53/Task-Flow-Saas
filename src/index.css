@@ -77,6 +77,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -191,6 +192,8 @@ a {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 .container {
@@ -460,7 +463,7 @@ a {
 /* Mobile Menu Panel */
 .mobile-menu {
   position: fixed;
-  top: 70px;
+  top: 80px;
   left: 0;
   right: 0;
   background: var(--bg-primary);
@@ -472,6 +475,10 @@ a {
   z-index: 999;
   box-shadow: var(--shadow-lg);
   animation: slideDown 0.3s ease;
+}
+
+.navbar.scrolled .mobile-menu {
+  top: 70px;
 }
 
 @keyframes slideDown {
@@ -578,13 +585,21 @@ a {
 
 .trust-logos {
   display: flex;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 1.5rem;
   align-items: center;
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--text-secondary);
   opacity: 0.7;
+}
+
+@media (max-width: 640px) {
+  .trust-logos {
+    justify-content: center;
+    gap: 1rem;
+  }
 }
 
 /* Hero Dashboard Preview */
@@ -910,6 +925,9 @@ a {
     align-items: stretch;
   }
   .mock-sidebar {
+    display: none;
+  }
+  .mock-search-bar {
     display: none;
   }
 }
@@ -1242,6 +1260,7 @@ a {
 .features-section {
   padding: 100px 0;
   position: relative;
+  overflow: hidden;
 }
 
 .features-header {
@@ -1336,6 +1355,7 @@ a {
 .metrics-section {
   padding: 100px 0;
   position: relative;
+  overflow: hidden;
 }
 
 .metrics-grid-layout {
@@ -1544,6 +1564,7 @@ a {
 .pricing-section {
   padding: 100px 0;
   position: relative;
+  overflow: hidden;
 }
 
 .pricing-header {
@@ -1754,6 +1775,8 @@ a {
 .checkout-modal-card {
   width: 100%;
   max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
   position: relative;
   background-color: var(--bg-secondary);
   border: 1px solid var(--card-border);
@@ -1762,6 +1785,12 @@ a {
   border-radius: var(--border-radius-md);
   text-align: left;
   animation: zoomIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (max-width: 640px) {
+  .checkout-modal-card {
+    padding: 1.5rem;
+  }
 }
 
 @keyframes zoomIn {
@@ -1911,6 +1940,7 @@ a {
 .faq-section {
   padding: 100px 0;
   position: relative;
+  overflow: hidden;
 }
 
 .faq-header {
@@ -2218,6 +2248,7 @@ a {
 .testimonials-section {
   padding: 100px 0;
   position: relative;
+  overflow: hidden;
 }
 
 .testimonials-header {
