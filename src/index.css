@@ -4,37 +4,41 @@
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Plus Jakarta Sans', sans-serif;
 
-  /* Premium Space Dark Theme Colors */
-  --bg-primary: #030014;
-  --bg-secondary: #0b0720;
-  --bg-tertiary: #130f30;
+  /* Recommended Theme Color Combination */
+  --bg-primary: #0F172A; /* Background */
+  --bg-secondary: #1E293B; /* Sidebar / Secondary Background */
+  --bg-tertiary: #1E293B;
   
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-primary: #F8FAFC; /* Main Text */
+  --text-secondary: #94A3B8; /* Secondary Text */
+  --text-muted: #64748B;
   
-  --accent-indigo: #6366f1;
+  --accent-indigo: #6366F1; /* Primary */
   --accent-indigo-glow: rgba(99, 102, 241, 0.15);
-  --accent-purple: #a855f7;
-  --accent-purple-glow: rgba(168, 85, 247, 0.15);
-  --accent-pink: #ec4899;
-  --accent-pink-glow: rgba(236, 72, 153, 0.15);
-  --accent-emerald: #10b981;
-  --accent-emerald-glow: rgba(16, 185, 129, 0.15);
-  --accent-amber: #f59e0b;
+  --accent-purple: #8B5CF6; /* Secondary */
+  --accent-purple-glow: rgba(139, 92, 246, 0.15);
+  --accent-pink: #06B6D4; /* Accent (Cyan) */
+  --accent-pink-glow: rgba(6, 182, 212, 0.15);
+  
+  --accent-emerald: #22C55E; /* Success */
+  --accent-emerald-glow: rgba(34, 197, 94, 0.15);
+  --accent-amber: #F59E0B; /* Warning */
+  
+  --error: #EF4444; /* Error */
+  --error-glow: rgba(239, 68, 68, 0.15);
 
-  --card-bg: rgba(255, 255, 255, 0.03);
-  --card-border: rgba(255, 255, 255, 0.08);
-  --card-hover-bg: rgba(255, 255, 255, 0.06);
-  --card-hover-border: rgba(168, 85, 247, 0.4);
+  --card-bg: rgba(30, 41, 59, 0.45);
+  --card-border: #334155; /* Border */
+  --card-hover-bg: rgba(30, 41, 59, 0.7);
+  --card-hover-border: rgba(139, 92, 246, 0.4);
 
-  --glass-bg: rgba(3, 0, 20, 0.7);
-  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(15, 23, 42, 0.75);
+  --glass-border: #334155; /* Border */
   
   --shadow-sm: 0 2px 8px -2px rgba(0, 0, 0, 0.5);
   --shadow-md: 0 4px 20px -4px rgba(0, 0, 0, 0.6);
   --shadow-lg: 0 10px 40px -10px rgba(0, 0, 0, 0.8);
-  --shadow-glow: 0 0 24px -4px rgba(168, 85, 247, 0.4);
+  --shadow-glow: 0 0 24px -4px rgba(139, 92, 246, 0.4);
 
   --transition-fast: 0.15s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -283,14 +287,14 @@ a {
 
 /* Text Gradients */
 .text-gradient-purple-blue {
-  background: linear-gradient(135deg, #a855f7 0%, #6366f1 50%, #3b82f6 100%);
+  background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-indigo) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .text-gradient-pink-orange {
-  background: linear-gradient(135deg, #ec4899 0%, #f59e0b 100%);
+  background: linear-gradient(135deg, var(--accent-pink) 0%, var(--accent-amber) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -656,9 +660,9 @@ a {
   display: inline-block;
 }
 
-.dot-red { background-color: #ef4444; }
-.dot-yellow { background-color: #f59e0b; }
-.dot-green { background-color: #10b981; }
+.dot-red { background-color: var(--error); }
+.dot-yellow { background-color: var(--accent-amber); }
+.dot-green { background-color: var(--accent-emerald); }
 
 .mock-search-bar {
   background: rgba(255, 255, 255, 0.05);
@@ -1169,29 +1173,29 @@ a {
 
 .priority-high {
   background: rgba(239, 68, 68, 0.1);
-  color: #ef4444;
+  color: var(--error);
 }
 
 .priority-high-icon {
-  color: #ef4444;
+  color: var(--error);
 }
 
 .priority-medium {
   background: rgba(245, 158, 11, 0.1);
-  color: #f59e0b;
+  color: var(--accent-amber);
 }
 
 .priority-medium-icon {
-  color: #f59e0b;
+  color: var(--accent-amber);
 }
 
 .priority-low {
-  background: rgba(16, 185, 129, 0.1);
-  color: #10b981;
+  background: rgba(34, 197, 94, 0.1);
+  color: var(--accent-emerald);
 }
 
 .priority-low-icon {
-  color: #10b981;
+  color: var(--accent-emerald);
 }
 
 .delete-task-btn {
@@ -1205,7 +1209,7 @@ a {
 }
 
 .delete-task-btn:hover {
-  color: #ef4444;
+  color: var(--error);
 }
 
 .task-card-title {
